@@ -14,8 +14,8 @@ Search for a dish and get the ingredients, step-by-step instructions and, where 
 There is nothing to install and no API key to set up.
 
 ```sh
-git clone https://github.com/Rohan-1854/Delicius_food_recipie.git
-cd Delicius_food_recipie
+git clone https://github.com/Rohan-1854/recipe-finder.git
+cd recipe-finder
 ```
 
 Open `Index.html` in a browser. You need an internet connection to load recipes.
